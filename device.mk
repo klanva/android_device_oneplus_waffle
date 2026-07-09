@@ -103,3 +103,6 @@ $(call inherit-product, device/oneplus/sm8650-common/common.mk)
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/waffle/waffle-vendor.mk)
+
+# OplusCamera port
+$(call inherit-product-if-exists, vendor/oplus/camera/waffle/opluscamera.mk)

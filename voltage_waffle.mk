@@ -12,7 +12,7 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/oneplus/waffle/device.mk)
 
 # Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/voltage/config/common_full_phone.mk)
 
 # Lunaris Flags
 LUNARIS_BUILD_TYPE := UNOFFICIAL
@@ -23,7 +23,7 @@ TARGET_SUPPORTED_REFRESH_RATES := 60,90,120
 WITH_GMS := true
 WITH_BCR := true
 
-PRODUCT_NAME := lineage_waffle
+PRODUCT_NAME := voltage_waffle
 PRODUCT_DEVICE := waffle
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
